@@ -26,5 +26,7 @@ Si se agrega contacto por formulario u otras integraciones:
 
 ✅ No hay .env requerido actualmente
 ✅ Todas las configuraciones están en código público
-✅ El repo es privado (ops-el-solar)
+⚠️ **El repo es PÚBLICO.** Nunca escribas aquí una llave real: cualquiera puede leer
+este archivo. Las credenciales reales van en `~/.claude/secrets/`, fuera del repo.
+(Corregido el 20-ago-2026: esta línea decía que el repo era privado y no lo es.)
 
