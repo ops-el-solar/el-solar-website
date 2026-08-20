@@ -1,10 +1,10 @@
 <!DOCTYPE html>
-<html lang="es" data-theme="dark">
+<html lang="es" data-theme="light">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>El Solar · Creativos que se pueden medir</title>
-  <meta name="description" content="Diseñamos sistemas que convierten ruido operativo en decisiones claras. Sistema Inteligente de Ventas B2B, Estrategia Creativa y Cultura IA para empresas en Latinoamérica." />
+  <meta name="description" content="Producimos los creativos que sostienen la pauta de marcas que venden en línea — y te decimos qué idea vendió y cuál no. Bogotá, Colombia." />
   <link rel="icon" type="image/svg+xml" href="/assets/images/global/logo/logo-favicon.svg" />
   <link rel="icon" type="image/x-icon" href="/favicon.svg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -32,6 +32,11 @@
     fbq('track', 'PageView');
   </script>
   <!-- End Meta Pixel Code -->
+  <script>
+    // Se aplica antes de pintar: sin esto la página arranca en el tema del HTML y salta
+    // al guardado cuando React monta, con un parpadeo visible.
+    try { document.documentElement.setAttribute('data-theme', localStorage.getItem('tema') || 'light') } catch (e) {}
+  </script>
 </head>
 <body>
   <noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=2114898828995080&ev=PageView&noscript=1" /></noscript>

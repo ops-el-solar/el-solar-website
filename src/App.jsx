@@ -1,4 +1,4 @@
-import { useState } from 'react'
+import { useState, useEffect } from 'react'
 import { BrowserRouter, Routes, Route, Navigate } from 'react-router-dom'
 import Layout from './components/Layout'
 import ScrollToTop from './components/ScrollToTop'
@@ -9,13 +9,21 @@ import Contacto from './pages/Contacto'
 import NotFound from './pages/NotFound'
 
 export default function App() {
-  const [theme, setTheme] = useState('dark')
+    /* Claro por defecto: la mayor parte del contenido es texto —los escalones, los precios,
+     lo que incluye cada uno— y en claro se lee mejor. El oscuro sigue disponible en el
+     interruptor y se recuerda entre visitas. */
+  const [theme, setTheme] = useState(
+    () => (typeof localStorage !== 'undefined' && localStorage.getItem('tema')) || 'light'
+  )
 
-  const toggleTheme = () => {
-    const next = theme === 'dark' ? 'light' : 'dark'
-    setTheme(next)
-    document.documentElement.setAttribute('data-theme', next)
-  }
+  /* El atributo se aplicaba solo al pulsar el interruptor, así que al cargar la página el
+     tema guardado no se respetaba: entrabas siempre en el de por defecto. */
+  useEffect(() => {
+    document.documentElement.setAttribute('data-theme', theme)
+    try { localStorage.setItem('tema', theme) } catch { /* modo privado */ }
+  }, [theme])
+
+  const toggleTheme = () => setTheme(theme === 'dark' ? 'light' : 'dark')
 
   return (
     <BrowserRouter>

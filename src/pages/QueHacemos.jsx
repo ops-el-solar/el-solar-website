@@ -110,12 +110,12 @@ export default function QueHacemos() {
               key={e.n}
               className={`p-8 md:p-10 border rounded-sm transition-colors duration-300 ${
                 e.destacado
-                  ? 'border-[var(--button-bg)] bg-[var(--accent-glow)]'
+                  ? 'border-[var(--acento)] bg-[var(--acento-suave)]'
                   : 'border-[var(--border-color)] hover:bg-[var(--accent-glow)]'
               }`}
             >
               <div className="grid md:grid-cols-12 gap-6 items-start">
-                <div className="md:col-span-1 text-3xl font-bold text-[var(--button-bg)] font-space">
+                <div className="md:col-span-1 text-3xl font-bold text-[var(--acento)] font-space">
                   {e.n}
                 </div>
 
@@ -129,7 +129,7 @@ export default function QueHacemos() {
                   <ul className="grid gap-2">
                     {e.incluye.map((i) => (
                       <li key={i} className="flex items-start gap-3 text-[var(--text-muted)] text-sm">
-                        <span className="mt-2 w-1 h-1 bg-[var(--button-bg)] rounded-full flex-shrink-0" />
+                        <span className="mt-2 w-1 h-1 bg-[var(--acento)] rounded-full flex-shrink-0" />
                         <span className="font-light leading-relaxed">{i}</span>
                       </li>
                     ))}
@@ -142,7 +142,7 @@ export default function QueHacemos() {
                 </div>
 
                 <div className="md:col-span-5 md:text-right">
-                  <div className="text-3xl font-bold text-[var(--button-bg)] font-space tabular-nums">
+                  <div className="text-3xl font-bold text-[var(--acento)] font-space tabular-nums">
                     {e.precio}
                   </div>
                   <div className="text-[10px] uppercase tracking-[0.2em] text-[var(--text-muted)] mt-2">

@@ -38,6 +38,8 @@
     --accent-glow: rgba(252, 194, 84, 0.07);
     --button-bg: #FCC254;
     --button-text: #3D2E05;
+    --acento: #FCC254;           /* sobre negro, el amarillo puro se lee perfecto */
+    --acento-suave: rgba(252, 194, 84, 0.14);
     --nav-glass: rgba(5, 5, 5, 0.75);
   }
 
@@ -50,8 +52,10 @@
     --border-color: rgba(0, 0, 0, 0.08);
     --accent-glow: rgba(252, 194, 84, 0.10);
     --button-bg: #0E0E0E;
-    --button-text: #FFFFFF;
-    --nav-glass: rgba(242, 242, 242, 0.85);
+    --button-text: #F7F7F4;
+    --acento: #8A6A1E;           /* amarillo tostado: la misma familia, pero legible sobre claro */
+    --acento-suave: rgba(252, 194, 84, 0.22);
+    --nav-glass: rgba(247, 247, 244, 0.85);
   }
 
   html {
