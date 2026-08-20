@@ -26,7 +26,7 @@
     --color-bg-light: #f8f9fa;
 
     /* Tipografía */
-    --font-primary: 'Inter', sans-serif;
+    --font-primary: 'Montserrat', system-ui, sans-serif;
 
     /* === Tema oscuro (default) === */
     --bg-main: #0E0E0E;
@@ -107,7 +107,10 @@
     position: fixed;
     bottom: 2rem;
     right: 2rem;
-    background: #25D366;
+    /* El verde de WhatsApp era el único color ajeno en toda la página y se llevaba la
+       atención por encima del acento de marca. El icono ya dice de qué es. */
+    background: var(--button-bg);
+    color: var(--button-text);
     width: 58px;
     height: 58px;
     border-radius: 50%;
