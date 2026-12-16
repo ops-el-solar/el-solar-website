@@ -28,7 +28,7 @@ export default function QuienesSomos() {
     <div className="pb-24">
       <PageSEO
         title="Quiénes Somos — El Solar Creative Group"
-        description="Somos un equipo de 4 operadores de negocios que usan IA para diseñar sistemas de crecimiento estructurado. Basados en Bogotá, trabajamos con empresas en Latinoamérica."
+        description="Somos una agencia data driven que usa IA para diseñar sistemas de crecimiento estructurado. Basados en Bogotá, trabajamos con empresas en Latinoamérica."
         path="/quienes-somos"
         ogImage="og-quienes-somos.png"
       />
