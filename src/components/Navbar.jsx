@@ -4,12 +4,14 @@ import { motion } from 'framer-motion'
 import { Menu, X } from 'lucide-react'
 import ThemeToggle from './ThemeToggle'
 
+/* El menú listaba tres servicios sueltos con nombres que no dicen qué compras
+   («Growth OS con IA»). Ahora hay una sola puerta —Qué hacemos— con los seis
+   escalones dentro, y el diagnóstico gratis destacado: es el destino que en el
+   A/B de abril trajo visitas un 39% más baratas que el chatbot. */
 const links = [
-  { label: 'Inicio', to: '/' },
-  { label: 'Sistema Inteligente de Ventas', to: '/sistema-inteligente-ventas' },
-  { label: 'Estrategia Creativa', to: '/estrategia-creativa' },
-  { label: 'Growth OS con IA', to: '/cultura-ia' },
-  { label: 'Quiénes Somos', to: '/quienes-somos' },
+  { label: 'Qué hacemos', to: '/que-hacemos' },
+  { label: 'Casos', to: '/casos' },
+  { label: 'Quiénes somos', to: '/quienes-somos' },
 ]
 
 export default function Navbar({ theme, toggleTheme }) {
